@@ -24,7 +24,9 @@ jobs:
       - run: flutter analyze
       - run: flutter test
       - run: flutter build apk --release
+      - name: Prepare APK for manual release upload
+        run: cp build/app/outputs/flutter-apk/app-release.apk arke-mobile-3.0.0.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: arke-mobile-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          name: arke-mobile-v3.0.0-apk
+          path: arke-mobile-3.0.0.apk
