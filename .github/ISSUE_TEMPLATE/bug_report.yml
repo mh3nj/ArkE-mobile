@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a bug, crash, or problem in ARK-E.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make ARK-E better. Fill in what you know. Short answers are fine.
+        You can also email report@mh3n.com.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+      placeholder: "When I ..., the app ... I expected ..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that show the problem.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ARK-E version
+      placeholder: "3.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - Web browser
+        - Android
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system, browser, or device
+      placeholder: "Windows 11, Chrome 140, Pixel 8, ..."
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots, logs, or error messages
+      description: Drag in images or paste error text here.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Other details that may help.

@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Email the maintainer
+    url: mailto:report@mh3n.com
+    about: Report a bug or problem by email.
+  - name: ARK-E Desktop
+    url: https://github.com/mh3nj/ArkE-desktop
+    about: Windows desktop client.
+  - name: ARK-E Mobile
+    url: https://github.com/mh3nj/ArkE-mobile
+    about: Android app built with Flutter.
+  - name: ARK-E Web
+    url: https://github.com/mh3nj/ArkE
+    about: Browser web app.
